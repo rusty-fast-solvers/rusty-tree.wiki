@@ -1,5 +1,4 @@
-
-## Usage
+## Python Library
 
 Write a script:
 
@@ -45,9 +44,7 @@ Run a script using mpi4py (specified in requirements)
 mpiexec -n <nprocs> python -m mpi4py /path/to/script/
 ```
 
-
-
-## Usage
+## Rust Library
 
 ```rust
 use rand::prelude::*;
