@@ -1,3 +1,7 @@
+# Rusty Tree
+
+Rusty tree is an implementation of octrees distributed with MPI for scientific computing. We base our implementation on the algorithms first presented in [1, 2].
+
 
 ## Citation
 
