@@ -46,6 +46,7 @@ mpiexec -n <nprocs> python -m mpi4py /path/to/script/
 
 ## Rust Library
 
+
 ```rust
 use rand::prelude::*;
 use rand::SeedableRng;
