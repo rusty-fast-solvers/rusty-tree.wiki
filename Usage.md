@@ -38,7 +38,7 @@ print(point_slice)
 print(key_slice)
 ```
 
-Run a script using mpi4py (specified in requirements)
+Run a script using mpi4py.
 
 ```bash
 mpiexec -n <nprocs> python -m mpi4py /path/to/script/
