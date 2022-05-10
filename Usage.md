@@ -85,8 +85,8 @@ fn main () {
 
     // Setup an MPI environment
     let universe: Universe = mpi::initialize().unwrap();
-    let comm: UserCommunicator = universe.world();
-    let comm = comm.split_by_color(Color::with_value(0)).unwrap();
+    let world: UserCommunicator = universe.world();
+    let comm = world.duplicate();
 
     // Unbalanced
     let unbalanced: DistributedTree = DistributedTree::new(&points, false, &comm)
