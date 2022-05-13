@@ -30,6 +30,11 @@ key_slice = balanced.keys[:10]
 # Slice of 10 points
 point_slice = balanced.points[:10]
 
+def foo(key):
+    """Some key processor function"""
+    pass
+
+# Iterating in this way avoids copying data from Rust to Python
 for key in key_slice:
     foo(key)
 
