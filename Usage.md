@@ -2,8 +2,6 @@ Trees can be serialized to HDF5, and their keys can be written to VTK format for
 
 ## Python Library
 
-### Setup a random distribution of points on each process, and use these to construct a tree.
-
 ```python
 from mpi4py import MPI
 import numpy as np
