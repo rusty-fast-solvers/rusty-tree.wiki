@@ -44,7 +44,7 @@ print(point_slice)
 print(key_slice)
 ```
 
-### (De)Serialization with HDF5
+### Serialization
 
 ```python
 
