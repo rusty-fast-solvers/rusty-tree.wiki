@@ -1,4 +1,4 @@
-Trees can be serialized to HDF5 and JSON (HDF5 only in Python), and their keys can be written to VTK for visualization purposes.
+Trees can be serialized to HDF5, and their keys can be written to VTK format for visualization purposes.
 
 ## Python Library
 
@@ -50,10 +50,10 @@ print(key_slice)
 
 # Read and redistribute tree across provided communicator.
 # Must match the communicator topology that the tree was created with.
-tree = DistributedTree.read_hdf5('/path/to/file.hdf5', world)
+tree = DistributedTree.read_hdf5('/path/to/file', world)
 
 # Write tree to disk
-tree.write_hdf5('/path/to/file.hdf5')
+tree.write_hdf5('/path/to/file')
 ```
 
 Run a script using mpi4py.
@@ -112,5 +112,24 @@ fn main () {
 
     // Balanced
     let balanced_tree: DistributedTree = DistributedTree::new(&points, true, &comm)
+}
+```
+
+### Serialization
+
+Serialization is an associated function on the `DistributedTree` types in order to allow for parallel writing.
+
+```rust
+use rusty_tree::distributed::{DistributedTree}
+
+fn main() {
+    // Read from disk, and redistribute
+    let tree = DistributedTree::read_hdf5(&world, "/path/to/file");
+    
+    // Serialize to disk
+    DistributedTree::write_hdf5(&world, "/path/to/file", tree);
+   
+   // Write keys to VTK for visualization 
+   DistributedTree::write_vtk(&world, "/path/to/file", tree);
 }
 ```
