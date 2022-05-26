@@ -10,7 +10,7 @@ Rusty tree is an implementation of octrees distributed with MPI for scientific c
   author = {{Timo Betcke, Srinath Kailasa}},
   title = {Rusty Tree,
   url = {https://github.com/rusty-fast-solveres/rusty-tree},
-  version = {0.1.0},
+  version = {1.1.0},
   date = {2022-03-20},
 }
 ```
